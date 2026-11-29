@@ -1,12 +1,25 @@
-# AeroFlow — interaktywny tunel aerodynamiczny 2D
+<!-- header:start -->
+<h1 align="center">AeroFlow</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="AeroFlow – Windows" width="460">
+  <a href="https://redzikowski.com/portfolio/aeroflow"><img src="docs/readme/icon.png" alt="AeroFlow" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/aeroflow">redzikowski.com/portfolio/aeroflow</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Rysujesz profil skrzydła, walec albo samochód, a program w czasie rzeczywistym liczy opływ, siły w niutonach i współczynniki oporu oraz nośności.</strong><br>
+  <em>Draw an airfoil, a cylinder or a car and the program computes the flow, forces in newtons and drag and lift coefficients in real time.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/aeroflow"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/aeroflow?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Przeciągnięcie profilu NACA 0012 przy 16°: pole wirowości liczone na GPU" width="860">
+</p>
+<!-- header:end -->
 
 Natywna aplikacja (Rust) do symulacji opływu ciał w czasie rzeczywistym — metodą siatkową Boltzmanna, **w jednostkach fizycznych**.
 Rysujesz profile lotnicze, walce, budynki czy samochód, wybierasz płyn, temperaturę i prędkość, a program liczy przepływ, siły w niutonach,
@@ -158,3 +171,13 @@ Licencja: MIT.
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="AeroFlow – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/aeroflow">redzikowski.com/portfolio/aeroflow</a></p>
+<!-- posters:end -->
