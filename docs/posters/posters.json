@@ -23,7 +23,28 @@
         "obliczenia na GPU",
         "ocena wiarygodności wyniku"
       ],
-      "meta": "Windows 10 i 11 · Linux"
+      "meta": "Windows 10 i 11 · Linux",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Airflow *live*",
+        "lead": "Draw a wing profile, a cylinder or a car, and the program computes the flow, forces in newtons and the drag and lift coefficients.",
+        "features": [
+          "NACA profiles",
+          "shapes drawn with a brush",
+          "Cd, Cl, Cm and Strouhal",
+          "computed on the GPU",
+          "result reliability rating"
+        ],
+        "meta": "Windows 10 and 11 · Linux",
+        "shots": [
+          {
+            "caption": "NACA 0012 profile at 16°"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "2D wind tunnel"
+  }
 }
