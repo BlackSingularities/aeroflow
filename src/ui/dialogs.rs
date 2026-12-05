@@ -93,7 +93,8 @@ impl App {
                     if ui.add(coffee).clicked() {
                         ui.ctx().open_url(egui::OpenUrl::new_tab("https://buycoffee.to/adamredzikowski"));
                     }
-                    let paypal = egui::Button::new(RichText::new("PayPal").strong().color(egui::Color32::WHITE)).fill(egui::Color32::from_rgb(0x00, 0x70, 0xBA));
+                    let paypal = egui::Button::new(RichText::new("PayPal").strong().color(egui::Color32::WHITE))
+                        .fill(egui::Color32::from_rgb(0x00, 0x70, 0xBA));
                     if ui.add(paypal).clicked() {
                         ui.ctx().open_url(egui::OpenUrl::new_tab("https://paypal.me/AdamRedzikowski"));
                     }
